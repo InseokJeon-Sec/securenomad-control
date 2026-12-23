@@ -1,0 +1,682 @@
+{
+ "name": "ISO/IEC 27001:2022",
+ "source": "ISO/IEC 27001:2022 본문(4~10장)과 부속서 A. 한국어 이름은 SecureNomad가 붙인 짧은 이름이며 표준 원문이 아닙니다.",
+ "themes": {
+  "5": "조직적 통제 (Organizational)",
+  "6": "인적 통제 (People)",
+  "7": "물리적 통제 (Physical)",
+  "8": "기술적 통제 (Technological)"
+ },
+ "clauses": [
+  {
+   "id": "§4.1",
+   "ko": "조직과 조직 상황의 이해",
+   "en": "Understanding the organization and its context"
+  },
+  {
+   "id": "§4.2",
+   "ko": "이해관계자의 요구 이해",
+   "en": "Needs and expectations of interested parties"
+  },
+  {
+   "id": "§4.3",
+   "ko": "ISMS 적용 범위 결정",
+   "en": "Determining the scope of the ISMS"
+  },
+  {
+   "id": "§5.1",
+   "ko": "리더십과 의지",
+   "en": "Leadership and commitment"
+  },
+  {
+   "id": "§5.2",
+   "ko": "정책",
+   "en": "Policy"
+  },
+  {
+   "id": "§5.3",
+   "ko": "조직의 역할·책임·권한",
+   "en": "Organizational roles, responsibilities and authorities"
+  },
+  {
+   "id": "§6.1.2",
+   "ko": "정보보호 위험 평가",
+   "en": "Information security risk assessment"
+  },
+  {
+   "id": "§6.1.3",
+   "ko": "정보보호 위험 처리",
+   "en": "Information security risk treatment"
+  },
+  {
+   "id": "§6.2",
+   "ko": "정보보호 목표와 달성 계획",
+   "en": "Information security objectives and planning"
+  },
+  {
+   "id": "§7.1",
+   "ko": "자원",
+   "en": "Resources"
+  },
+  {
+   "id": "§7.2",
+   "ko": "역량",
+   "en": "Competence"
+  },
+  {
+   "id": "§7.3",
+   "ko": "인식",
+   "en": "Awareness"
+  },
+  {
+   "id": "§7.4",
+   "ko": "의사소통",
+   "en": "Communication"
+  },
+  {
+   "id": "§7.5",
+   "ko": "문서화된 정보",
+   "en": "Documented information"
+  },
+  {
+   "id": "§8.1",
+   "ko": "운영 계획 및 통제",
+   "en": "Operational planning and control"
+  },
+  {
+   "id": "§8.2",
+   "ko": "위험 평가 수행",
+   "en": "Information security risk assessment (performing)"
+  },
+  {
+   "id": "§8.3",
+   "ko": "위험 처리 수행",
+   "en": "Information security risk treatment (performing)"
+  },
+  {
+   "id": "§9.1",
+   "ko": "모니터링·측정·분석·평가",
+   "en": "Monitoring, measurement, analysis and evaluation"
+  },
+  {
+   "id": "§9.2",
+   "ko": "내부 감사",
+   "en": "Internal audit"
+  },
+  {
+   "id": "§9.3",
+   "ko": "경영 검토",
+   "en": "Management review"
+  },
+  {
+   "id": "§10.1",
+   "ko": "지속적 개선",
+   "en": "Continual improvement"
+  },
+  {
+   "id": "§10.2",
+   "ko": "부적합과 시정조치",
+   "en": "Nonconformity and corrective action"
+  }
+ ],
+ "annex": [
+  {
+   "id": "A.5.1",
+   "ko": "정보보호 정책",
+   "en": "Policies for information security",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.2",
+   "ko": "정보보호 역할과 책임",
+   "en": "Information security roles and responsibilities",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.3",
+   "ko": "직무 분리",
+   "en": "Segregation of duties",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.4",
+   "ko": "경영진 책임",
+   "en": "Management responsibilities",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.5",
+   "ko": "관계 기관과의 연락",
+   "en": "Contact with authorities",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.6",
+   "ko": "전문가 그룹과의 연락",
+   "en": "Contact with special interest groups",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.7",
+   "ko": "위협 인텔리전스",
+   "en": "Threat intelligence",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.8",
+   "ko": "프로젝트 관리의 정보보호",
+   "en": "Information security in project management",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.9",
+   "ko": "정보 및 관련 자산 목록",
+   "en": "Inventory of information and other associated assets",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.10",
+   "ko": "자산의 허용 가능한 사용",
+   "en": "Acceptable use of information and other associated assets",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.11",
+   "ko": "자산 반납",
+   "en": "Return of assets",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.12",
+   "ko": "정보 분류",
+   "en": "Classification of information",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.13",
+   "ko": "정보 표시",
+   "en": "Labelling of information",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.14",
+   "ko": "정보 전송",
+   "en": "Information transfer",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.15",
+   "ko": "접근통제",
+   "en": "Access control",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.16",
+   "ko": "신원 관리",
+   "en": "Identity management",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.17",
+   "ko": "인증 정보",
+   "en": "Authentication information",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.18",
+   "ko": "접근 권한",
+   "en": "Access rights",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.19",
+   "ko": "공급자 관계의 정보보호",
+   "en": "Information security in supplier relationships",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.20",
+   "ko": "공급자 계약의 정보보호",
+   "en": "Addressing information security within supplier agreements",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.21",
+   "ko": "ICT 공급망 정보보호 관리",
+   "en": "Managing information security in the ICT supply chain",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.22",
+   "ko": "공급자 서비스 모니터링·검토·변경 관리",
+   "en": "Monitoring, review and change management of supplier services",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.23",
+   "ko": "클라우드 서비스 사용 보안",
+   "en": "Information security for use of cloud services",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.24",
+   "ko": "사고 관리 계획과 준비",
+   "en": "Information security incident management planning and preparation",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.25",
+   "ko": "보안 이벤트 평가와 결정",
+   "en": "Assessment and decision on information security events",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.26",
+   "ko": "보안 사고 대응",
+   "en": "Response to information security incidents",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.27",
+   "ko": "보안 사고로부터의 학습",
+   "en": "Learning from information security incidents",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.28",
+   "ko": "증거 수집",
+   "en": "Collection of evidence",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.29",
+   "ko": "업무 중단 시 정보보호",
+   "en": "Information security during disruption",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.30",
+   "ko": "업무 연속성을 위한 ICT 준비",
+   "en": "ICT readiness for business continuity",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.31",
+   "ko": "법적·규제·계약 요구사항",
+   "en": "Legal, statutory, regulatory and contractual requirements",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.32",
+   "ko": "지식재산권",
+   "en": "Intellectual property rights",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.33",
+   "ko": "기록 보호",
+   "en": "Protection of records",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.34",
+   "ko": "개인정보 보호",
+   "en": "Privacy and protection of PII",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.35",
+   "ko": "정보보호의 독립적 검토",
+   "en": "Independent review of information security",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.36",
+   "ko": "정보보호 정책·규칙·표준 준수",
+   "en": "Compliance with policies, rules and standards for information security",
+   "theme": "5"
+  },
+  {
+   "id": "A.5.37",
+   "ko": "문서화된 운영 절차",
+   "en": "Documented operating procedures",
+   "theme": "5"
+  },
+  {
+   "id": "A.6.1",
+   "ko": "신원 조회",
+   "en": "Screening",
+   "theme": "6"
+  },
+  {
+   "id": "A.6.2",
+   "ko": "고용 계약 조건",
+   "en": "Terms and conditions of employment",
+   "theme": "6"
+  },
+  {
+   "id": "A.6.3",
+   "ko": "정보보호 인식·교육·훈련",
+   "en": "Information security awareness, education and training",
+   "theme": "6"
+  },
+  {
+   "id": "A.6.4",
+   "ko": "징계 절차",
+   "en": "Disciplinary process",
+   "theme": "6"
+  },
+  {
+   "id": "A.6.5",
+   "ko": "퇴직·직무 변경 후 책임",
+   "en": "Responsibilities after termination or change of employment",
+   "theme": "6"
+  },
+  {
+   "id": "A.6.6",
+   "ko": "비밀유지 계약",
+   "en": "Confidentiality or non-disclosure agreements",
+   "theme": "6"
+  },
+  {
+   "id": "A.6.7",
+   "ko": "원격 근무",
+   "en": "Remote working",
+   "theme": "6"
+  },
+  {
+   "id": "A.6.8",
+   "ko": "보안 이벤트 보고",
+   "en": "Information security event reporting",
+   "theme": "6"
+  },
+  {
+   "id": "A.7.1",
+   "ko": "물리적 보안 경계",
+   "en": "Physical security perimeters",
+   "theme": "7"
+  },
+  {
+   "id": "A.7.2",
+   "ko": "물리적 출입",
+   "en": "Physical entry",
+   "theme": "7"
+  },
+  {
+   "id": "A.7.3",
+   "ko": "사무실·시설 보안",
+   "en": "Securing offices, rooms and facilities",
+   "theme": "7"
+  },
+  {
+   "id": "A.7.4",
+   "ko": "물리적 보안 모니터링",
+   "en": "Physical security monitoring",
+   "theme": "7"
+  },
+  {
+   "id": "A.7.5",
+   "ko": "물리적·환경적 위협 대비",
+   "en": "Protecting against physical and environmental threats",
+   "theme": "7"
+  },
+  {
+   "id": "A.7.6",
+   "ko": "보안구역 내 작업",
+   "en": "Working in secure areas",
+   "theme": "7"
+  },
+  {
+   "id": "A.7.7",
+   "ko": "책상·화면 정리",
+   "en": "Clear desk and clear screen",
+   "theme": "7"
+  },
+  {
+   "id": "A.7.8",
+   "ko": "장비 배치와 보호",
+   "en": "Equipment siting and protection",
+   "theme": "7"
+  },
+  {
+   "id": "A.7.9",
+   "ko": "외부 반출 자산 보안",
+   "en": "Security of assets off-premises",
+   "theme": "7"
+  },
+  {
+   "id": "A.7.10",
+   "ko": "저장 매체",
+   "en": "Storage media",
+   "theme": "7"
+  },
+  {
+   "id": "A.7.11",
+   "ko": "지원 설비",
+   "en": "Supporting utilities",
+   "theme": "7"
+  },
+  {
+   "id": "A.7.12",
+   "ko": "배선 보안",
+   "en": "Cabling security",
+   "theme": "7"
+  },
+  {
+   "id": "A.7.13",
+   "ko": "장비 유지보수",
+   "en": "Equipment maintenance",
+   "theme": "7"
+  },
+  {
+   "id": "A.7.14",
+   "ko": "장비의 안전한 폐기·재사용",
+   "en": "Secure disposal or re-use of equipment",
+   "theme": "7"
+  },
+  {
+   "id": "A.8.1",
+   "ko": "사용자 단말",
+   "en": "User endpoint devices",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.2",
+   "ko": "특수 접근 권한",
+   "en": "Privileged access rights",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.3",
+   "ko": "정보 접근 제한",
+   "en": "Information access restriction",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.4",
+   "ko": "소스 코드 접근",
+   "en": "Access to source code",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.5",
+   "ko": "안전한 인증",
+   "en": "Secure authentication",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.6",
+   "ko": "용량 관리",
+   "en": "Capacity management",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.7",
+   "ko": "악성코드 대응",
+   "en": "Protection against malware",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.8",
+   "ko": "기술적 취약점 관리",
+   "en": "Management of technical vulnerabilities",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.9",
+   "ko": "구성 관리",
+   "en": "Configuration management",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.10",
+   "ko": "정보 삭제",
+   "en": "Information deletion",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.11",
+   "ko": "데이터 마스킹",
+   "en": "Data masking",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.12",
+   "ko": "데이터 유출 방지",
+   "en": "Data leakage prevention",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.13",
+   "ko": "정보 백업",
+   "en": "Information backup",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.14",
+   "ko": "정보처리시설 이중화",
+   "en": "Redundancy of information processing facilities",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.15",
+   "ko": "로깅",
+   "en": "Logging",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.16",
+   "ko": "모니터링 활동",
+   "en": "Monitoring activities",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.17",
+   "ko": "시간 동기화",
+   "en": "Clock synchronization",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.18",
+   "ko": "특수 유틸리티 사용",
+   "en": "Use of privileged utility programs",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.19",
+   "ko": "운영 시스템 소프트웨어 설치",
+   "en": "Installation of software on operational systems",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.20",
+   "ko": "네트워크 보안",
+   "en": "Networks security",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.21",
+   "ko": "네트워크 서비스 보안",
+   "en": "Security of network services",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.22",
+   "ko": "네트워크 분리",
+   "en": "Segregation of networks",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.23",
+   "ko": "웹 필터링",
+   "en": "Web filtering",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.24",
+   "ko": "암호 사용",
+   "en": "Use of cryptography",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.25",
+   "ko": "안전한 개발 생명주기",
+   "en": "Secure development life cycle",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.26",
+   "ko": "애플리케이션 보안 요구사항",
+   "en": "Application security requirements",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.27",
+   "ko": "안전한 시스템 아키텍처·엔지니어링 원칙",
+   "en": "Secure system architecture and engineering principles",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.28",
+   "ko": "시큐어 코딩",
+   "en": "Secure coding",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.29",
+   "ko": "개발·인수 단계 보안 시험",
+   "en": "Security testing in development and acceptance",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.30",
+   "ko": "외주 개발",
+   "en": "Outsourced development",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.31",
+   "ko": "개발·시험·운영 환경 분리",
+   "en": "Separation of development, test and production environments",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.32",
+   "ko": "변경 관리",
+   "en": "Change management",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.33",
+   "ko": "시험 정보",
+   "en": "Test information",
+   "theme": "8"
+  },
+  {
+   "id": "A.8.34",
+   "ko": "감사 시험 중 시스템 보호",
+   "en": "Protection of information systems during audit testing",
+   "theme": "8"
+  }
+ ]
+}

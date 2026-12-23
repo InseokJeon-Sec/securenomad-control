@@ -1,0 +1,3 @@
+__pycache__/
+# Actions 배포용 워크플로 사본. PC에서 .github/workflows/로 옮기면 Actions 배포로 바꿀 수 있다(그때 Pages 설정도 GitHub Actions로).
+/deploy.yml
