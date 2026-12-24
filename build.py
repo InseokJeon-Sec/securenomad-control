@@ -1,16 +1,18 @@
 """Control First (control.securenomad.kr) — ISMS-P ↔ ISO/IEC 27001:2022 통제 매핑.
 
 표준 라이브러리만 쓴다. data/*.json을 읽어 dist/ 아래 정적 페이지 한 장을 만든다.
-    python3 -m unittest && python3 build.py    # docs/ 생성 → 커밋하면 배포
+    python3 -m unittest && python3 build.py    # 로컬: docs/ 생성 (배포는 GitHub Actions)
 """
 import html
+import os
 import json
 import shutil
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-DIST = ROOT / "docs"   # GitHub Pages가 main 브랜치의 docs/를 그대로 배포한다
+# GitHub Actions(.github/workflows/deploy.yml)에서는 dist/에 만들어 배포한다. 로컬에서는 docs/에 만들어 미리 본다.
+DIST = ROOT / ("dist" if os.environ.get("GITHUB_ACTIONS") else "docs")
 KST = timezone(timedelta(hours=9))
 URL = "https://control.securenomad.kr/"
 DRAFT = True   # 검토가 끝나면 False: 검색 노출 허용, 초안 띠 제거
@@ -179,7 +181,7 @@ def main():
     (DIST / "CNAME").write_text("control.securenomad.kr\n", "utf-8")
     (DIST / "robots.txt").write_text("User-agent: *\nDisallow: /\n" if DRAFT else f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", "utf-8")
     (DIST / ".nojekyll").write_text("", "utf-8")
-    print(f"docs 완성: ISMS-P {len(items)}개, 부속서 A {len(iso['annex'])}개")
+    print(f"{DIST.name} 완성: ISMS-P {len(items)}개, 부속서 A {len(iso['annex'])}개")
 
 
 if __name__ == "__main__":

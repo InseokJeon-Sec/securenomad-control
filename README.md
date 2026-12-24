@@ -7,8 +7,7 @@ python3 -m unittest    # 매핑 검사
 python3 build.py       # docs/ 생성 (표준 라이브러리만 사용)
 ```
 
-배포: GitHub Pages "Deploy from a branch" → `main` / `docs`. 데이터를 고치면 위 두 명령을 돌리고 `docs/`까지 함께 커밋한다.
-(`.github/workflows/deploy.yml`로 Actions 배포도 가능하지만, 원격 도구로는 그 위치에 파일을 둘 수 없어 지금은 쓰지 않는다.)
+배포: main에 푸시하면 GitHub Actions(`.github/workflows/deploy.yml`)가 검사·생성·배포한다(Pages Source = GitHub Actions). 로컬에서 `build.py`를 돌리면 `docs/`에 만들어져 미리 볼 수 있다(`docs/`는 예전 배포 방식의 흔적, 배포에는 쓰지 않음).
 
 ## 데이터
 | 파일 | 내용 |
