@@ -101,3 +101,4 @@ footer .wrap{display:flex;justify-content:space-between}
   .refs,.note,.en{padding-left:0}
 }
 @media (max-width:400px){.brand .sep,.brand .site,.brand .home{display:none}}
+@media (max-width:360px){.sn-sites a,.sn-sites a[aria-current]{padding:3px 5px;font-size:11.5px}.theme{margin-left:4px}}
