@@ -14,6 +14,12 @@ class TestMapping(unittest.TestCase):
     def test_flags(self):      # 표시 값은 정해진 것만
         self.assertTrue(all(v["flag"] in ("", "kr", "partial") for v in self.mp["map"].values()))
 
+    def test_kr_laws(self):    # 국내 특화 항목에는 법령 링크가 붙는다
+        for k, v in self.mp["map"].items():
+            if v["flag"] == "kr":
+                self.assertTrue(v.get("laws"), k)
+                self.assertTrue(all(x["url"].startswith("https://") for x in v["laws"]))
+
     def test_page(self):       # 모든 항목에 바로 가는 주소가 있다
         items = build.check(self.isms, self.iso, self.mp)
         html = build.page(self.isms, self.iso, self.mp, items)

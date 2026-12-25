@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent
 DIST = ROOT / ("dist" if os.environ.get("GITHUB_ACTIONS") else "docs")
 KST = timezone(timedelta(hours=9))
 URL = "https://control.securenomad.kr/"
-DRAFT = True   # 검토가 끝나면 False: 검색 노출 허용, 초안 띠 제거
+DRAFT = False  # 검토가 끝나면 False: 검색 노출 허용, 초안 띠 제거
 
 e = lambda s: html.escape(str(s), quote=True)
 anchor = lambda s: s.replace("§", "c").replace(".", "-")   # §5.1 → c5-1, A.8.5 → A-8-5, 2.5.3 → 2-5-3
@@ -60,6 +60,10 @@ def isms_section(isms, iso, mp):
                 m = mp["map"][i["id"]]
                 flag = f'<span class="flag {m["flag"]}" title="{e(FLAG[m["flag"]][1])}">{FLAG[m["flag"]][0]}</span>' if m["flag"] else ""
                 note = f'<p class="note">{e(m["note"])}</p>' if m["note"] else ""
+                if m.get("laws"):
+                    links = [*m["laws"], mp["guide"]]
+                    note += ('<p class="laws"><span>관련 법령·가이드</span>'
+                             + "".join(f'<a href="{e(x["url"])}" target="_blank" rel="noopener">{e(x["name"])}</a>' for x in links) + '</p>')
                 key = " ".join([i["id"], i["name"], *m["refs"], *(names[r] for r in m["refs"]), m["note"]])
                 rows.append(f'<li class="row" id="isms-{anchor(i["id"])}" data-flag="{m["flag"]}" data-key="{e(key.lower())}">'
                             f'<div class="what"><span class="id">{e(i["id"])}</span><h4>{e(i["name"])}</h4>{flag}</div>'
@@ -162,6 +166,7 @@ def page(isms, iso, mp, items):
 <li><b>매핑 방식</b>항목의 요구 내용이 겹치는 통제를 붙였습니다. 한 항목이 여러 통제와, 한 통제가 여러 항목과 이어질 수 있습니다. "국내 특화"는 ISO에 직접 대응이 없거나 국내 법이 더 구체적인 항목, "부분 대응"은 ISO 통제가 요구의 일부만 다루는 항목입니다.</li>
 <li><b>이름 표기</b>ISO 통제의 한국어 이름은 SecureNomad가 붙인 짧은 이름이며 표준 원문 번역이 아닙니다. 원문은 ISO/IEC 27001:2022 표준을, ISMS-P 세부 내용은 한국인터넷진흥원 ISMS-P 인증기준 안내서를 확인하세요.</li>
 <li><b>앞으로</b>정부가 2026년 4월 발표한 ISMS·ISMS-P 제도 개선안의 "강화 인증" 기준(약 20개 추가)은 확정 기준이 공개되면 반영합니다. 이후 NIST CSF 2.0 등 다른 기준도 연결할 계획입니다.</li>
+<li><b>참고용</b>SecureNomad가 정리한 매핑이며 공식 대응표가 아닙니다. 인증 심사 판단은 각 기준 원문과 관련 법령을 따르세요.</li>
 <li><b>상태</b>{"초안 · 검토 중" if DRAFT else "검토 완료"} · 마지막 생성 {today}</li>
 </ul>
 </section>
@@ -179,6 +184,9 @@ def main():
     shutil.copytree(ROOT / "static", DIST)
     (DIST / "index.html").write_text(page(isms, iso, mp, items), "utf-8")
     (DIST / "CNAME").write_text("control.securenomad.kr\n", "utf-8")
+    if not DRAFT:
+        (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                                          f'<url><loc>{URL}</loc><lastmod>{datetime.now(KST).date()}</lastmod></url></urlset>\n', "utf-8")
     (DIST / "robots.txt").write_text("User-agent: *\nDisallow: /\n" if DRAFT else f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", "utf-8")
     (DIST / ".nojekyll").write_text("", "utf-8")
     print(f"{DIST.name} 완성: ISMS-P {len(items)}개, 부속서 A {len(iso['annex'])}개")
