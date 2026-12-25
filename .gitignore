@@ -2,3 +2,5 @@ __pycache__/
 dist/
 # Actions 워크플로를 .github/workflows/로 옮길 때 남은 사본
 /deploy.yml
+# 예전 배포 방식의 출력 폴더(더 쓰지 않음)
+/docs/

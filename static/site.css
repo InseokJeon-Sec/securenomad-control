@@ -84,6 +84,14 @@ ul{padding:0;list-style:none}
 .lawcards{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 12px;padding-left:calc(3.6em + 8px);font-size:13px}
 .lawcards span{color:var(--dim)}
 .lawcards small{color:var(--dim);font-size:12px}
+.lawcards .ext{color:var(--ink2);text-decoration:underline;text-underline-offset:2px}
+.gist{grid-column:1/-1;padding-left:calc(3.6em + 8px);font-size:14px;color:var(--ink2)}
+.gap{grid-column:1/-1;padding-left:calc(3.6em + 8px);font-size:13px;color:var(--dim)}
+.gap b{margin-right:6px;color:var(--kr);font-weight:700}
+.flag.enh{background:var(--gap-bg);color:var(--gap)}
+.lab{color:var(--dim)}
+.dl{display:inline-flex;align-items:center;min-height:34px;margin-left:auto;padding:0 12px;border-radius:999px;color:var(--brand-ink);font-size:14px;font-weight:600}
+.dl:hover{background:var(--hover);text-decoration:none}
 
 /* 법령 카드 */
 .lawcard .what{align-items:center}
@@ -101,6 +109,7 @@ ul{padding:0;list-style:none}
 .arts li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:4px 16px;padding:7px 0;border-top:1px dashed var(--line)}
 .art{display:flex;gap:8px;align-items:baseline;font-size:14px}
 .art b{flex:none;min-width:5.5em;color:var(--brand-ink);font-variant-numeric:tabular-nums}
+.art b .lab{font-weight:600}
 .art a{text-decoration:underline;text-underline-offset:2px}
 .arts .refs .chip{font-size:13px;padding:2px 8px}
 
@@ -112,14 +121,19 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--dim);font-siz
 footer .wrap{display:flex;justify-content:space-between}
 
 @media (max-width:860px){
-  .own{display:none}
+  .bar{flex-wrap:wrap}
+  .own{order:3;flex-basis:100%;overflow-x:auto;margin:0 -16px;padding:0 10px 6px;scrollbar-width:none}
+  .own::-webkit-scrollbar{display:none}
+  .own a{padding:4px 10px;font-size:14px}
   .brand{flex:1;margin-right:8px}
   .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
   .row{grid-template-columns:minmax(0,1fr)}
   .tools{position:static}
-  html{scroll-padding-top:76px}
-  .row{scroll-margin-top:80px}
-  .refs,.note,.laws,.lawcards{padding-left:calc(3.6em + 8px)}
+  html{scroll-padding-top:110px}
+  .row{scroll-margin-top:110px}
+  .stats li:last-child:nth-child(odd){grid-column:1/-1}
+  .dl{margin-left:0}
+  .refs,.note,.laws,.lawcards,.gist,.gap{padding-left:calc(3.6em + 8px)}
   .lawcard .refs,.arts .refs{padding-left:0}
   .arts li{grid-template-columns:minmax(0,1fr)}
 }
@@ -127,7 +141,7 @@ footer .wrap{display:flex;justify-content:space-between}
   .sn-sites a,.sn-sites a[aria-current]{padding:3px 7px;font-size:12.5px}
   .theme{margin-left:6px}
   .wrap{padding:0 16px}
-  .refs,.note,.laws,.lawcards,.en{padding-left:0}
+  .refs,.note,.laws,.lawcards,.gist,.gap,.en{padding-left:0}
 }
 @media (max-width:400px){.brand .sep,.brand .site,.brand .home span{display:none}}
 @media (max-width:360px){.sn-sites a,.sn-sites a[aria-current]{padding:3px 5px;font-size:11.5px}.theme{margin-left:4px}}
