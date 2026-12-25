@@ -129,9 +129,9 @@ def page(isms, iso, mp, items):
 </head>
 <body>
 <header class="top"><div class="bar">
-<a class="brand" href="./"><img src="img/logo.svg" alt="" width="32" height="32"><span class="home">SecureNomad</span><span class="sep">/</span><span class="site">Control First</span></a>
+<div class="brand"><a class="home" href="https://securenomad.kr/" aria-label="SecureNomad 대문" title="SecureNomad 대문으로 이동"><img src="img/logo.svg" alt="" width="32" height="32"><span>SecureNomad</span></a><span class="sep">/</span><a class="site" href="./">Control First</a></div>
 <nav class="own" aria-label="Control First"><a href="#isms">ISMS-P → ISO</a><a href="#iso">ISO → ISMS-P</a><a href="#about">안내</a></nav>
-<nav class="sn-sites" aria-label="SecureNomad 사이트"><a href="https://news.securenomad.kr/">News</a><a href="https://patch.securenomad.kr/">Patch First</a><a href="https://wiki.securenomad.kr/">Wiki</a><a href="./" aria-current="page">Control</a></nav>
+<nav class="sn-sites" aria-label="SecureNomad 사이트"><a href="https://news.securenomad.kr/">News</a><a href="https://patch.securenomad.kr/">Patch First</a><a href="./" aria-current="page">Control</a><a href="https://wiki.securenomad.kr/">Wiki</a></nav>
 {THEME}
 </div></header>
 {draft}
@@ -148,7 +148,7 @@ def page(isms, iso, mp, items):
 </ul>
 </section>
 <div class="tools" role="search">
-<input id="q" type="search" placeholder="항목 번호나 이름으로 찾기 (예: 2.5.3, 로그, A.8.15)" aria-label="통제 찾기" autocomplete="off">
+<input id="q" type="search" placeholder="번호·이름으로 찾기 (예: 2.5.3, 로그)" aria-label="통제 찾기" autocomplete="off">
 <div class="filters" role="group" aria-label="걸러 보기">
 <button type="button" data-f="" aria-pressed="true">전체</button>
 <button type="button" data-f="kr" aria-pressed="false">국내 특화 {kr}</button>
